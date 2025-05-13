@@ -33,3 +33,33 @@ $$
 ## Elasticities
 
 
+
+
+
+$$
+\epsilon_{rz} = \epsilon_{rz} (ij) = \max \left( rz_{min}, \min \left[ rz_{max}, rz_{0} + rza \cdot \left( \frac{\min \left( APZ(ij, ref), OG\_APZ \right)}{15 \text{ Minuten}} \right) + rzb \cdot \left( \frac{RZ(ij, ref)}{45 \text{ Minuten}} \right) \right] \right)
+$$
+
+
+$$
+\epsilon_{uh} = \epsilon_{uh} (ij) = \max \left( uh_{min}, \min \left[ uh_{max}, uh_{0} + uha \cdot \left( \frac{\min \left( APZ(ij, ref), OG\_APZ \right)}{15 \text{ Minuten}} \right) + uhb \cdot \left( \frac{RZ(ij, ref)}{45 \text{ Minuten}} \right) \right] \right)
+$$
+
+
+$$
+\epsilon_{bh} = \epsilon_{bh} (ij) = \max \left( bh_{min}, \min \left[ bh_{max}, bh_{0} + bha \cdot \left( \frac{\min \left( APZ(ij, ref), OG\_APZ \right)}{15 \text{ Minuten}} \right) + bhb \cdot \left( \frac{RZ(ij, ref)}{45 \text{ Minuten}} \right) \right] \right)
+$$
+
+
+Values for 
+* rz0,rza,rzb
+* uh0,uha, uhb
+* bh0, bha, bhb
+* rzmin, rzmax
+* bhmin, bhmax, 
+* uhmin, uhmax
+
+are dependent of the demand segment (Fr, Pe, Ge) and also of the relation i,j (Binnenverkehr vs International).
+
+
+
