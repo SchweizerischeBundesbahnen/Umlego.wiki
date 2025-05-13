@@ -1,5 +1,8 @@
 # Bewerto
 
+In order to compute a new schedule, three factors are taken into account: the journey time, the adaptation time, and the number of transfers.
+
+
 ## Skim Matrices
 
 | Name|  Short| Short German | Description |
@@ -13,3 +16,7 @@ All skim matrices are mean values weighted by the demand over all found connecti
 $$
 \text{Mean Matrix} = \frac{\sum_{i=1}^{n} (v_i \cdot d_i)}{\sum_{i=1}^{n} d_i}
 $$
+
+## Elasticities
+
+
