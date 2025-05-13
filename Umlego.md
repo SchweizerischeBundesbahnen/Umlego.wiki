@@ -2,6 +2,19 @@
 
 In order to compute a new schedule, three factors are taken into account: the journey time, the adaptation time, and the number of transfers.
 
+$$
+D_{var, i, j} = D_{ref, i, j} * F_{JRT, i, j} * F_{ADT, i, j} * F_{NTR, i, j}
+$$
+
+
+## Factors
+
+The factors are derived from the ratio of the skim matrices raised to the power of elasticity.
+
+$$
+\text{Factor} = F_{Skim, i, j}= \left( \frac{Skim_{var, i, j}}{Skim_{ref, i, j}} \right)^{Elasticity_{Skim,i, j}}
+$$
+
 
 ## Skim Matrices
 
