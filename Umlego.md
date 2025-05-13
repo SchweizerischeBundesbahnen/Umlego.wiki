@@ -68,5 +68,30 @@ Values for
 
 are dependent of the demand segment (Fr, Pe, Ge) and also of the relation i,j (Binnenverkehr vs International).
 
+## Outputs
+
+### winner/loser
+
+A CSV file with following columns: 
+* from_zone_name
+* to_zone_name
+* JRT_ref
+* JRT_var
+* ADT_ref
+* ADT_var
+* NTR_ref
+* NTR_var
+* D_ref
+* D_var
+* F_JRT
+* F_ADT
+* F_NTR
+
+
+### PuT Path File
+
+
+
+
 
 
