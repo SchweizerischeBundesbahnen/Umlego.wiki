@@ -32,6 +32,7 @@ $$
 | Number of transfers| NTR| UH |Number of transfers|
 
 All skim matrices are mean values weighted by the demand over all found connections.
+Only Relations with demand have values for skims.
 
 $$
 \text{Mean Matrix} = \frac{\sum_{i=1}^{n} (v_i \cdot d_i)}{\sum_{i=1}^{n} d_i}
