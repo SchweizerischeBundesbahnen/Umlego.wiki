@@ -68,6 +68,15 @@ Values for
 * uhmin, uhmax
 
 are dependent of the demand segment (Fr, Pe, Ge) and also of the relation i,j (Binnenverkehr vs International).
+A relation is classified as "International" when at least one of the zones has the variable "MARKTGEBIETVARELAST" set to "Ausland". 
+
+
+
+
+
+
+
+
 
 ## Outputs
 
