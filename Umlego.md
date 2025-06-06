@@ -25,11 +25,11 @@ $$
 
 ## Skim Matrices
 
-| Name|  Short| Short German | Description |
-| -------- | ------- | ------- |------- |
-| Journey Time  | JRT | RZ |Duration between leaving the origin zone and arriving at the destination zone.|
-| Adaptation Time| ADT| APZ |Duration between the desired departure time and the actual departure time|
-| Number of transfers| NTR| UH |Number of transfers|
+| Name|  Short| Short German | Description | Unit |
+| -------- | ------- | ------- |------- |------|
+| Journey Time  | JRT | RZ |Duration between leaving the origin zone and arriving at the destination zone.| Minutes|
+| Adaptation Time| ADT| APZ |Duration between the desired departure time and the actual departure time|Minutes|
+| Number of transfers| NTR| UH |Number of transfers|-|
 
 All skim matrices are mean values weighted by the demand over all found connections.
 Only Relations with demand have values for skims.
@@ -45,17 +45,17 @@ $$
 
 
 $$
-\epsilon_{rz} = \epsilon_{rz} (ij) = \max \left( rz_{min}, \min \left[ rz_{max}, rz_{0} + rza \cdot \left( \frac{\min \left( APZ(ij, ref), OG\_APZ \right)}{15 \text{ Minuten}} \right) + rzb \cdot \left( \frac{RZ(ij, ref)}{45 \text{ Minuten}} \right) \right] \right)
+\epsilon_{rz} = \epsilon_{rz} (ij) = \max \left( rz_{min}, \min \left[ rz_{max}, rz_{0} + rza \cdot \left( \frac{\min \left( APZ(ij, ref), OG\_{APZ} \right)}{15 \text{ Minuten}} \right) + rzb \cdot \left( \frac{RZ(ij, ref)}{45 \text{ Minuten}} \right) \right] \right)
 $$
 
 
 $$
-\epsilon_{uh} = \epsilon_{uh} (ij) = \max \left( uh_{min}, \min \left[ uh_{max}, uh_{0} + uha \cdot \left( \frac{\min \left( APZ(ij, ref), OG\_APZ \right)}{15 \text{ Minuten}} \right) + uhb \cdot \left( \frac{RZ(ij, ref)}{45 \text{ Minuten}} \right) \right] \right)
+\epsilon_{uh} = \epsilon_{uh} (ij) = \max \left( uh_{min}, \min \left[ uh_{max}, uh_{0} + uha \cdot \left( \frac{\min \left( APZ(ij, ref), OG\_{APZ} \right)}{15 \text{ Minuten}} \right) + uhb \cdot \left( \frac{RZ(ij, ref)}{45 \text{ Minuten}} \right) \right] \right)
 $$
 
 
 $$
-\epsilon_{bh} = \epsilon_{bh} (ij) = \max \left( bh_{min}, \min \left[ bh_{max}, bh_{0} + bha \cdot \left( \frac{\min \left( APZ(ij, ref), OG\_APZ \right)}{15 \text{ Minuten}} \right) + bhb \cdot \left( \frac{RZ(ij, ref)}{45 \text{ Minuten}} \right) \right] \right)
+\epsilon_{bh} = \epsilon_{bh} (ij) = \max \left( bh_{min}, \min \left[ bh_{max}, bh_{0} + bha \cdot \left( \frac{\min \left( APZ(ij, ref), OG\_{APZ} \right)}{15 \text{ Minuten}} \right) + bhb \cdot \left( \frac{RZ(ij, ref)}{45 \text{ Minuten}} \right) \right] \right)
 $$
 
 
@@ -67,9 +67,11 @@ Values for
 * bhmin, bhmax, 
 * uhmin, uhmax
 
+
 are dependent of the demand segment (Fr, Pe, Ge) and also of the relation i,j (Binnenverkehr vs International).
 A relation is classified as "International" when at least one of the zones has the variable "MARKTGEBIETVARELAST" set to "Ausland". 
 
+The Maximum value for the Adaptation Time (ADT, $OG_{APZ}$) is 90 minutes. 
 
 
 
