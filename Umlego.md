@@ -23,6 +23,12 @@ $$
 $$
 
 
+For the Skim "NTR" a constant of  0.5 is added to value of the reference and to the variant
+
+$$
+\text{NTR} = F_{NTR, i, j}= \left( \frac{NTR_{var, i, j}+0.5}{NTR_{ref, i, j}+0.5} \right)^{Elasticity_{NTR,i, j}}
+$$
+
 ## Skim Matrices
 
 | Name|  Short| Short German | Description | Unit |
